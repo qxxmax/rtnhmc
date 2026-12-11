@@ -14,7 +14,7 @@ two-dimensional φ⁴ theory.
 
 **Links:** paper [arXiv:2607.15682](https://arxiv.org/abs/2607.15682) ·
 blog post (English / Chinese) <https://qxxmax.github.io/assets/blog/nhmc/> ·
-data, trained models and figure scripts: Zenodo, DOI [10.5281/zenodo.24163330](https://doi.org/10.5281/zenodo.24163330)
+models, data and figure scripts on [Zenodo](https://doi.org/10.5281/zenodo.24163330)
 
 ## Quick start (CPU is fine)
 
@@ -74,8 +74,3 @@ python code/exp_chains.py --run-dir runs/L8_k0.27_buf_s0 --ckpt kernel_final.pt 
 
 `--method` is `imh`, `rt` or `rtp:s`. `--L` and `--L2` run a frozen model on another lattice size. Tests:
 `python -m pytest -s tests`.
-
-## Data
-
-Trained models, chains, references, figure data and plotting scripts: Zenodo, DOI
-[10.5281/zenodo.24163330](https://doi.org/10.5281/zenodo.24163330) (CC-BY-4.0).
