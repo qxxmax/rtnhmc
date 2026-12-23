@@ -1,7 +1,7 @@
 # rtnhmc: round-trip updates of learned nonequilibrium Hamiltonian paths
 
-Code for the paper *Round-Trip Updates of Learned Nonequilibrium Hamiltonian Paths: Predictable Acceptance and
-Generalization in Lattice Field Theory* (M. Qian, [arXiv:2607.15682](https://arxiv.org/abs/2607.15682)).
+Code for the paper *Round-trip updates of learned nonequilibrium Hamiltonian paths: predictable acceptance and
+transfer in lattice field theory* (M. Qian, [arXiv:2607.15682](https://arxiv.org/abs/2607.15682)).
 
 Neural nonequilibrium Hamiltonian Monte Carlo (NHMC) learns a multistage path of stochastic Hamiltonian stages that
 carries a simple initial field to configurations of a lattice field theory. A round-trip update walks back from the
@@ -14,7 +14,7 @@ two-dimensional φ⁴ theory.
 
 **Links:** paper [arXiv:2607.15682](https://arxiv.org/abs/2607.15682) ·
 blog post (English / Chinese) <https://qxxmax.github.io/assets/blog/nhmc/> ·
-models, data and figure scripts on [Zenodo](https://doi.org/10.5281/zenodo.24163330)
+models, data and figure scripts on [Zenodo](https://doi.org/10.5281/zenodo.24163329)
 
 ## Quick start (CPU is fine)
 

@@ -297,7 +297,7 @@ print(f"TI reference {LOGZ_TI:.4f} +- {LOGZ_TI_ERR:.4f}; chain acceptance {est['
 md(r"""
 ## 7. Paper figures
 
-The figures of the paper are redrawn from the Zenodo record (DOI [10.5281/zenodo.24163330](https://doi.org/10.5281/zenodo.24163330)),
+The figures of the paper are redrawn from the Zenodo record (DOI [10.5281/zenodo.24163329](https://doi.org/10.5281/zenodo.24163329)),
 which contains the plotted data and the plotting scripts.
 """)
 
